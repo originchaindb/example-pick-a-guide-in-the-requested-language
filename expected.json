@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "id": "A",
+      "lang": "en"
+    },
+    {
+      "id": "B",
+      "lang": "es"
+    },
+    {
+      "id": "C",
+      "lang": "fr"
+    }
+  ],
+  [
+    {
+      "id": "B",
+      "body": "lago abre a las ocho"
+    }
+  ]
+]
