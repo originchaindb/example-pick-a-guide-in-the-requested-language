@@ -1,6 +1,6 @@
 # Pick a guide in the requested language
 
-**Public parks** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3605) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#pick-a-guide-in-the-requested-language)
+**Public parks** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3605)
 
 **Can a visitor read the original Spanish guide?** A multilingual park app can retrieve an approved translation when one is available. Visitors get the words the park actually published.
 
